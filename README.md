@@ -1,3 +1,5 @@
+# Hello Goodwaller, I'm Ali and happy to be here 👋
+
 # imAli
 
 A modern, full-featured application built with Node.js and React.
